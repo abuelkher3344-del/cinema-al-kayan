@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --kayan-bg: #0B0F17;
+  --kayan-surface: #121826;
+  --kayan-elevated: #1A2234;
+  --kayan-gold: #E5A93C;
+  --kayan-gold-soft: rgba(229, 169, 60, 0.16);
+}
+
+html,
+body {
+  background-color: var(--kayan-bg);
+  color: #F1F5F9;
+  font-family: 'Cairo', 'Tajawal', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+}
+
+/* Remote Control / Keyboard TV D-Pad Focus Ring */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid #E5A93C;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 6px rgba(229, 169, 60, 0.24);
+  transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+/* TV Big Screen Mode Scaling */
+html[data-tv-mode='true'] {
+  font-size: 18px;
+}
+
+html[data-tv-mode='true'] .tv-focus-card:focus-visible,
+html[data-tv-mode='true'] .tv-focus-card:hover {
+  transform: scale(1.03);
+}
+
+/* Subtle Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0B0F17;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #273248;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3B4C6B;
+}
+
+/* Hide horizontal scrollbar on filter strips while preserving scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

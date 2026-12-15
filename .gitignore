@@ -1,0 +1,29 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+*.tsbuildinfo
+*.log
+
+# Environment & Secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+security_keys/
+*.jks
+*.keystore
+signing-info.txt
+*subscription*.json
+*.m3u
+*.m3u8
+بيانات التطبيق الكاملة/
+ملفات النشر النهائية - Google Play/
+
+# Android Build Artifacts (NEVER commit)
+*.aab
+*.apk
+
+# OS & Editor Junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

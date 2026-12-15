@@ -1,0 +1,41 @@
+{
+  "id": "./?source=pwa",
+  "name": "سينما الكيان — Cinema Al-Kayan",
+  "short_name": "سينما الكيان",
+  "description": "منصة وتطبيق سينما الكيان: أفلام ومسلسلات ومواسم رمضان المصرية، برامج ومسرحيات، محتوى تركي وهندي وأجنبي مع 3 مشغلات مدمجة ودعم الاشتراكات.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0B0F17",
+  "background_color": "#0B0F17",
+  "categories": ["entertainment", "video"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

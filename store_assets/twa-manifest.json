@@ -1,0 +1,43 @@
+{
+  "packageId": "io.github.abuelkher3344_del.cinemaalkayan",
+  "host": "abuelkher3344-del.github.io",
+  "name": "سينما الكيان — Cinema Al-Kayan",
+  "launcherName": "سينما الكيان",
+  "display": "standalone",
+  "themeColor": "#0B0F17",
+  "navigationColor": "#0B0F17",
+  "navigationColorDark": "#0B0F17",
+  "navigationDividerColor": "#1A2234",
+  "navigationDividerColorDark": "#1A2234",
+  "backgroundColor": "#0B0F17",
+  "enableNotifications": false,
+  "startUrl": "/cinema-al-kayan/",
+  "iconUrl": "https://abuelkher3344-del.github.io/cinema-al-kayan/icons/icon-512.png",
+  "maskableIconUrl": "https://abuelkher3344-del.github.io/cinema-al-kayan/icons/icon-512.png",
+  "monochromeIconUrl": "https://abuelkher3344-del.github.io/cinema-al-kayan/icons/icon-192.png",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "../security_keys/android.keystore",
+    "alias": "cinemaalkayan"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://abuelkher3344-del.github.io/cinema-al-kayan/manifest.json",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "fullScopeUrl": "https://abuelkher3344-del.github.io/cinema-al-kayan/",
+  "minSdkVersion": 23,
+  "orientation": "default",
+  "fingerprints": [],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": [],
+  "appVersion": "1.0.0"
+}

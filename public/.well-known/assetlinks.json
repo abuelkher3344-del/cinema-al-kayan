@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.abuelkher3344_del.cinemaalkayan",
+      "sha256_cert_fingerprints": [
+        "60:9A:C6:7F:BA:01:7D:23:6D:85:58:B7:1F:4C:60:BA:F8:3E:F4:C1:EF:74:D6:E7:14:81:7F:C8:76:FF:04:77"
+      ]
+    }
+  }
+]
