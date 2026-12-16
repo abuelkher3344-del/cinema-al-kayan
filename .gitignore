@@ -27,3 +27,7 @@ signing-info.txt
 Thumbs.db
 .vscode/
 .idea/
+# Security & Build Hygiene
+*.p12
+*.pem
+build/

@@ -1,0 +1,11 @@
+﻿لينك الموبايل: https://abuelkher3344-del.github.io/cinema-al-kayan/ (PWA جاهز للتثبيت — مفتاح التوقيع جاهز ولم يُبنَ ملف AAB بعد)
+لينك الكمبيوتر: https://abuelkher3344-del.github.io/cinema-al-kayan/
+لينك التجربة: https://abuelkher3344-del.github.io/cinema-al-kayan/ (الرابط المباشر الموحّد)
+
+================================================================================
+بيانات إضافية — سينما الكيان (Cinema Al-Kayan v1.0.0)
+================================================================================
+- مستودع GitHub: https://github.com/abuelkher3344-del/cinema-al-kayan
+- سياسة الخصوصية: https://abuelkher3344-del.github.io/cinema-al-kayan/privacy-policy.html
+- ملف Digital Asset Links الجذري: https://abuelkher3344-del.github.io/.well-known/assetlinks.json
+- معرف الحزمة (Package ID): io.github.abuelkher3344_del.cinemaalkayan
