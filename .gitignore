@@ -31,3 +31,14 @@ Thumbs.db
 *.p12
 *.pem
 build/
+
+# Mandatory Secrets & Signing Protection
+*.key
+*signing-info*
+signing/keys/
+*.idsig
+admin-and-env-info.txt
+مهم_جداً_لا_غنى_عنه/
+التحديثات المستقبلية والباسورد/
+الكلمات السرية ومفاتيح التحديثات المستقبلية/
+ملفات البيئة السرية/
